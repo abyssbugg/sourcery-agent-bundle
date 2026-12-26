@@ -133,3 +133,9 @@ npm test                                      # tests/constants.spec.ts fails on
 ```
 
 Sourcery's PR review commands (review, summary, guide, title, resolve, dismiss, create issue) remain GitHub/GitLab comment or label commands — implement those through your Git provider connector, not the Sourcery REST API.
+
+## Code signing policy
+
+Free code signing provided by [SignPath.io](https://signpath.io/), certificate by
+[SignPath Foundation](https://signpath.org/). See
+[CODE_SIGNING.md](CODE_SIGNING.md) for team roles and the privacy policy.
